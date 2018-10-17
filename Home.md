@@ -1,1 +1,1 @@
-Welcome to the kanban wiki!
+Welcome to the kanban wiki!  Learn about [CycleTime]
