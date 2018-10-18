@@ -1,0 +1,1 @@
+Queues are states in a Kanban [system](KanbanSystem) where work is waiting for an [activity](Activity).
