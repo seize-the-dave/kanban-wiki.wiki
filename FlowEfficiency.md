@@ -1,1 +1,1 @@
-Flow efficiency is calculated by dividing the amount of time a [work item](WorkItem) spends in value-adding [activities](Activities) as a proportion of its total [cycle time](CycleTime).
+Flow efficiency is calculated by dividing the amount of time a [work item](WorkItem) spends in value-adding [activities](Activity) as a proportion of its total [cycle time](CycleTime).
