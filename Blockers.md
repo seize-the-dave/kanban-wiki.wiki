@@ -1,0 +1,1 @@
+A blocker is a way of indicating that a [work item](WorkItem) cannot progress through its [work flow](WorkFlow) due to an internal or external impediment.
