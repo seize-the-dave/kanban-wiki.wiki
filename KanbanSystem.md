@@ -1,1 +1,1 @@
-A Kanban system describes a sequence of workflow [states](WorkflowState) for processing particular [types](WorkItemType) of [work](WorkItem) for customer.  Usually part of a wider [value stream](ValueStream).
+A Kanban system describes a sequence of workflow [states](WorkflowState) for processing particular [types](WorkItemType) of [work](WorkItem) for customer.  Systems are usually part of a wider [value stream](ValueStream).
