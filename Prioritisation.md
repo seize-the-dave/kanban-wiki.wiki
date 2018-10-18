@@ -1,0 +1,3 @@
+Prioritisation determines the order in which items are pulled from one [state](WorkflowState) to the next.  Different system [queues](Queues) may be prioritised differently.
+
+For example, the [backlog](Backlog) may be prioritised by -- amongst other things -- Cost of Delay in order to maximise value, whereas queues _after_ the [commitment point](CommitmentPoint) may be prioritised by their age in order maximise predictability.
