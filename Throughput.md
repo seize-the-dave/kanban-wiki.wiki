@@ -1,1 +1,1 @@
-This is the capacity of the Kanban [system](KanbanSystem).  Equivalent to the [departure rate](DepartureRate).
+This is the [capacity](Capacity) of the Kanban [system](KanbanSystem).  Equivalent to the [departure rate](DepartureRate).
