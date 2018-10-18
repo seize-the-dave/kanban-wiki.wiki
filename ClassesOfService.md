@@ -1,3 +1,10 @@
+Kanban has four _default_ classes of service:
+
+1. Standard
+1. Expedite
+1. Fixed Date
+1. Intangible
+
 # Learn More
 
 * [Class Warfare - Daniel Vacanti](https://vimeo.com/43187054)
