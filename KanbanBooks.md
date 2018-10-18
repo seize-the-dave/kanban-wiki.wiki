@@ -1,0 +1,6 @@
+* [Kanban: Successful Evolutionary Change for Your Technology Business](http://amzn.eu/d/i7mOwDg)
+* [Essential Kanban Condensed](http://amzn.eu/d/a47hW7M)
+* [Kanban from the Inside](http://amzn.eu/d/ipXmpT1)
+* [Making Work Visible](http://amzn.eu/d/gAoWdDS)
+* [Actionable Agile Metrics for Predictability](http://amzn.eu/d/cDQ7tTI)
+* [Practical Kanban](http://amzn.eu/d/85M1KR3)
