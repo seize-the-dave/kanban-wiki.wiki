@@ -1,1 +1,1 @@
-One or more Kanban [systems](KanbanSystem) in sequence.
+A sequence of one or more Kanban [systems](KanbanSystem).  See [Customer Kanban](CustomerKanban).
