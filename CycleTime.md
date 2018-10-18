@@ -1,1 +1,1 @@
-Cycle time is the time taken for a [work item](WorkItem) to travel from the point of [commitment](CommitmentPoint) to the point of [departure](DeparturePoint)
+Cycle time is the time taken for a [work item](WorkItem) to travel through a system from the point of [commitment](CommitmentPoint) to the point of [departure](DeparturePoint).
