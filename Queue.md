@@ -1,1 +1,1 @@
-Queues are a wasteful state of a [work items](WorkItem) where it is waiting to be pulled into a value-adding [activity](Activity)
+Queues are a wasteful state of a [work items](WorkItem) where it is waiting to be pulled into a value-adding [activity](Activity).
