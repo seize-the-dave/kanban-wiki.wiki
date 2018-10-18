@@ -1,0 +1,1 @@
+An avatar is commonly used in a Kanban [system](KanbanSystem) to represent which [worker](Worker) is currently performing an [activity](Activity) on a [work item](WorkItem).
