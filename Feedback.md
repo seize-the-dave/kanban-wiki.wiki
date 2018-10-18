@@ -1,2 +1,2 @@
-This page is for feedback.  It should not be confused with [FeedbackLoops](FeedbackLoops)...
+This page is for feedback on the wiki itself.  Not to be confused with [FeedbackLoops](FeedbackLoops).
 ***
