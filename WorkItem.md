@@ -1,0 +1,1 @@
+A piece of work that moves through a Kanban system.
