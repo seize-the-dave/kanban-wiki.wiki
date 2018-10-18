@@ -1,1 +1,1 @@
-Either an [activity](Activity) or a [queue](Queue).
+A distinct stage in a Kanban [system](KanbanSystem).  Either an [activity](Activity) or a [queue](Queue).
