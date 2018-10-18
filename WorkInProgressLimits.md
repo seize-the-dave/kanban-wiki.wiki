@@ -4,3 +4,4 @@ Limiting WIP is a key practice of Kanban.  Limiting the maximum (or minimum) WIP
 - WIP for particular [work item types](WorkItemType)
 - WIP for an individual [worker](Worker)
 - WIP for [classes of service](ClassesOfService)
+- WIP for the entire system (CONWIP)
