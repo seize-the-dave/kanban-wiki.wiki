@@ -1,1 +1,1 @@
-Workflow describes how a [work item](WorkItem) moves through a service.
+Workflow describes how a [work item](WorkItem) moves through a Kanban [system](KanbanSystem).
