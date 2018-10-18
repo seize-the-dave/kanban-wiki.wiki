@@ -1,0 +1,1 @@
+Can refer to the capacity of a particular [activity](Activity) or a system as a whole ([throughput](Throughput)).
