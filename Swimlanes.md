@@ -1,0 +1,1 @@
+Swimlanes are a [visualisation](Visualisation) technique for a [kanban board](KanbanBoard)
