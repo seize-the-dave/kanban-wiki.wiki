@@ -1,0 +1,1 @@
+Work in progress (WIP) is a measure of work flowing through a Kanban [system](KanbanSystem).  One of Kanban's key practices is [limiting WIP](WorkInProgressLimits).
