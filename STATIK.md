@@ -1,4 +1,4 @@
-STATIK stands for "Systems Thinking Approach to Introducing Kanban".  It consists of a number of steps:
+STATIK stands for "Systems Thinking Approach to Introducing Kanban".  It consists of the following steps:
 
 1. Understand the purpose of the [system](KanbanSystem)
 1. Understand sources of dissatisfaction
