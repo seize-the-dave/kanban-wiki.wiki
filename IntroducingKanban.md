@@ -1,1 +1,1 @@
-See [STATIK](STATIK)
+See [STATIK](STATIK), but also [simulations](Simulations)
