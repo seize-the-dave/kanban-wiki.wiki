@@ -1,0 +1,1 @@
+Workflow describes how a [work item](WorkItem) moves through a service.
