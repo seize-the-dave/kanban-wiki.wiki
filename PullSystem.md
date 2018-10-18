@@ -1,1 +1,1 @@
-A pull system describes a workflow system where work is pulled into a [downstream](Downstream) stage from an [upstream](Upstream) stage when [capacity](Capacity) becomes available.
+A pull system describes a workflow system where work is pulled into a [downstream](Downstream) state from an [upstream](Upstream) state when [capacity](Capacity) becomes available.
