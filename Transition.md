@@ -3,3 +3,5 @@ Transitions describe how work moves between the different [states](WorkflowState
 - [Arrival point](ArrivalPoint)
 - [Commitment point](CommitmentPoint)
 - [Departure point](DeparturePoint)
+
+[Push-pull boundaries](PushPullBoundary) are a special type of transitions.
