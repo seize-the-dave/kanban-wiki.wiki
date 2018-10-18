@@ -1,1 +1,1 @@
-Queues are a wasteful state in a [work flow](Workflow) where [work](WorkItem) is waiting to be pulled into a value-adding [activity](Activity).
+Queues are a wasteful state in a [work flow](Workflow) where [work](WorkItem) is waiting to be [pulled](PullSystem) into a value-adding [activity](Activity).
