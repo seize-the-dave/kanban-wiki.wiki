@@ -1,0 +1,1 @@
+Commitment comes in two forms: [asymmetric](AsymmetricCommitment) and [symmetric](SymmetricCommitment).
