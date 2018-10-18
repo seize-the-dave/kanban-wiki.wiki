@@ -1,4 +1,4 @@
-This wiki is attempt to curate current thinking in Kanban in one place to help students of Kanban (including me) to learn more about Kanban and grow their knowledge.
+This wiki is attempt to curate current thinking in Kanban in one place to help students of Kanban (including me) to learn more about Kanban and grow their understanding.
 
 # Contributing
 
