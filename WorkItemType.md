@@ -1,0 +1,1 @@
+A work item's type describes its dominant characteristics.
