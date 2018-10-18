@@ -1,0 +1,1 @@
+Symmetric commitment occurs when one person requesting a service and another person fulfilling that request agree on how the work will be scheduled. Contrast with [asymmetric](AsymmetricCommitment).
