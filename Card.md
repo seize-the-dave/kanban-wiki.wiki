@@ -1,0 +1,1 @@
+Physical manifestation of a piece of [work](WorkItem).
