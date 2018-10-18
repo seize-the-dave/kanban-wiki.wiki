@@ -2,7 +2,9 @@ This wiki is attempt to curate current thinking in Kanban.
 
 # Contributing
 
-This is an open Wiki. If you see something that could be improved, please improve it.  If you can't find something you think ought to be here, please add it.  Please respect other people's copyright.
+This is an open Wiki. If you see something that could be improved, please improve it.  If you can't find something you think ought to be here, please add it.
+
+Please respect other people's copyright.
 
 # Feedback
 
