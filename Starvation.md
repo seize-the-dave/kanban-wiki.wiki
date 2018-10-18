@@ -1,0 +1,1 @@
+Starvation occurs when a there is no work available to pull into a state with capacity.
