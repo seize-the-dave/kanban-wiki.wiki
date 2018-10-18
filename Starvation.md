@@ -1,1 +1,1 @@
-Starvation occurs when a there is no work available to pull into a state with available capacity.
+Starvation occurs when a there is no work available to pull into a state with available capacity.  This is usually combatted with minimum [WIP limits](WorkInProgressLimits).
