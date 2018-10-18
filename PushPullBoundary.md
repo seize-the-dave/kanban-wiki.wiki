@@ -1,0 +1,1 @@
+Push-pull boundaries are found on either side of a [pull-system](PullSystem).  Examples of these are the [commitment point](CommitmentPoint) and [departure point](DeparturePoint).
