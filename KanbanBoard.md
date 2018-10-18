@@ -1,1 +1,1 @@
-Physical or [digital](KanbanSoftware) board for tracking the movement of [work](WorkItem) through a Kanban [system](KanbanSystem).  Boards often consist of a number of different columns that represent [activities](Activities).
+Physical or [digital](KanbanSoftware) board for tracking the movement of [work](WorkItem) through a Kanban [system](KanbanSystem).  Boards often consist of a number of different columns that represent [activities](Activity) and [queues](Queue).
