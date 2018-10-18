@@ -1,5 +1,6 @@
-This wiki exists to bring learning materials about kanban into the open.
+This wiki exists to collate learning materials for Kanban.
 
 # Good places to start
 
-* [Cycle time](CycleTime)
+* [CycleTime](CycleTime)
+* [KanbanSystem](KanbanSystem)
