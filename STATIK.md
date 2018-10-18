@@ -8,6 +8,6 @@ STATIK stands for "Systems Thinking Approach to Introducing Kanban".  It consist
 1. Design Kanban systems
 1. Roll out
 
-# Further Reading
+# Learn More
 
 * https://www.slideshare.net/asplake/statik-kanbans-hidden-gem
