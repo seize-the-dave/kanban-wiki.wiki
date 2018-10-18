@@ -1,1 +1,5 @@
-Welcome to the kanban wiki!  Learn about [cycle time](CycleTime)
+This wiki exists to bring learning materials about kanban into the open.
+
+# Good places to start
+
+* [Cycle time](CycleTime)
