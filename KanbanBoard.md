@@ -1,0 +1,1 @@
+Physical or [digital](KanbanSoftware) board for tracking the movement of [work](WorkItem) through a Kanban [system](KanbanSystem).
