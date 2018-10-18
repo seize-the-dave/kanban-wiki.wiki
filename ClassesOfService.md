@@ -1,9 +1,11 @@
-Kanban has four _default_ classes of service:
+Kanban has four _default_ classes of service.
 
 1. Standard
 1. Expedite
 1. Fixed Date
 1. Intangible
+
+Each class of service typically has a different [service level expectation](ServiceLevelExpectation).
 
 # Learn More
 
