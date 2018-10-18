@@ -1,1 +1,1 @@
-A work item's type describes its dominant characteristics.  For example, a bug, or a user story.
+A work item's type describes its dominant characteristics.  For example, a bug, or a feature.
