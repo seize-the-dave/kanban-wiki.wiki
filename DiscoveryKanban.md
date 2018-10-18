@@ -1,1 +1,3 @@
-See http://www.discovery-kanban.com/
+# Learn More
+
+* http://www.discovery-kanban.com/
