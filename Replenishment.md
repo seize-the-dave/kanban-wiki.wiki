@@ -1,0 +1,1 @@
+The replenishment meeting is used for deciding which work to [commit](CommitmentPoint) to.  Typically this meeting involves collaborating with customers.
