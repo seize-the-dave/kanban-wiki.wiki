@@ -2,6 +2,7 @@ A Kanban system describes a sequence of workflow [states](WorkflowState) for pro
 
 Kanban is sometimes referred to as System Kanban or Delivery Kanban.  Others varieties of Kanban are:
 
+* [Customer Kanban](CustomerKanban)
 * [Discovery Kanban](DiscoveryKanban)
 * [Personal Kanban](PersonalKanban)
 * [Upstream Kanban](UpstreamKanban)
