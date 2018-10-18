@@ -2,4 +2,4 @@ Transitions describe how work moves between the different [states](WorkflowState
 
 - [Arrival point](ArrivalPoint)
 - [Commitment point](CommitmentPoint)
-- [Delivery point](DeliveryPoint)
+- [Departure point](DeparturePoint)
