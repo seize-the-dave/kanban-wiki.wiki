@@ -1,0 +1,1 @@
+Either an [activity](Activity) or a [queue](Queue).
