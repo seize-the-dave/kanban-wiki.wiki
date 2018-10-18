@@ -1,1 +1,1 @@
-One or more Kanban [systems](KanbanSystem).
+One or more Kanban [systems](KanbanSystem) in sequence.
