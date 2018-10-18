@@ -1,1 +1,1 @@
-A service level expectation (SLE) is a forecast of a [cycle time](CycleTime) range (e.g. 12 days or less) and a cumulative probability (e.g. 85%).  SLEs are used to help customers understand the predictability of a [system](KanbanSystem).
+A service level expectation (SLE) is a forecast of a [cycle time](CycleTime) range (e.g. 12 days or less) and a cumulative probability (e.g. 85%).  SLEs are used to help customers understand the [predictability](Predictability) of a [system](KanbanSystem).
