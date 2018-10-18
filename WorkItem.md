@@ -1,1 +1,1 @@
-A piece of work that moves through a Kanban system.
+A piece of work that moves through a Kanban [system](KanbanSystem).
