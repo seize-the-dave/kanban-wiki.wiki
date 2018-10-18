@@ -1,1 +1,1 @@
-Relates to a preceding state in a Kanban [system](KanbanSystem) or preceding system in a [value stream](ValueStream).
+Relates to a preceding state in a Kanban [system](KanbanSystem) or preceding system in a [value stream](ValueStream).  See [UpstreamKanban](UpstreamKanban).
