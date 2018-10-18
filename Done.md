@@ -1,0 +1,1 @@
+Typically the first state following the [departure point](DeparturePoint).
