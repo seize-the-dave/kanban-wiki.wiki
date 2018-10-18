@@ -1,0 +1,1 @@
+A Kanban system is a team that services particular [types](WorkItemType) of [work](WorkItem) for consumers.
