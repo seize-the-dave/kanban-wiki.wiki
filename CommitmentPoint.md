@@ -1,1 +1,1 @@
-Commitment comes in two forms: [asymmetric](AsymmetricCommitment) and [symmetric](SymmetricCommitment).
+[Transition](Transition) immediate following a system [backlog](Backlog).  Commitment comes in two forms: [asymmetric](AsymmetricCommitment) and [symmetric](SymmetricCommitment).
