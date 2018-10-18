@@ -1,0 +1,1 @@
+A service level expectation (SLE) is a forecast of a [cycle time](CycleTime) range (e.g. 12 days or less) and a probability (e.g. 85%).
