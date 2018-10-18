@@ -1,1 +1,1 @@
-Transition between two [workflow](Workflow) [stages](Stage) which determines when [cycle time](CycleTime) stops.
+Transition between two [workflow](Workflow) [states](WorkflowState) which determines when [cycle time](CycleTime) stops.
