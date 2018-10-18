@@ -1,4 +1,4 @@
-Kanban has four _default_ classes of service.
+Kanban has four _default_ classes of service which correspond to different needs:
 
 1. Standard
 1. Expedite
