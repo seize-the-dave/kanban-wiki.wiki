@@ -1,1 +1,1 @@
-Push-pull boundary [transition](Transition) immediate following a system [backlog](Backlog).  Commitment comes in two forms: [asymmetric](AsymmetricCommitment) and [symmetric](SymmetricCommitment).
+The commitment point is a push-pull boundary [transition](Transition) immediate following a system [backlog](Backlog).  Commitment comes in two forms: [asymmetric](AsymmetricCommitment) and [symmetric](SymmetricCommitment).
