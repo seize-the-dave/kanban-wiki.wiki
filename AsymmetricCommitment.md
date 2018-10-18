@@ -1,0 +1,1 @@
+Asymmetric commitment describes a service where [cycle time](CycleTime) starts as soon as a service request has been submitted.  Contrast with [symmetric](SymmetricCommitment).
