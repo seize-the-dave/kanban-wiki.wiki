@@ -1,0 +1,1 @@
+The backlog is a [queue](Queue) that typically sits between the [arrival point](ArrivalPoint) and the [commitment point](CommitmentPoint).
