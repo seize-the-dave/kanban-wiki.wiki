@@ -1,0 +1,1 @@
+The number of new work items that pass the [departure point](DeparturePoint) over a time period.  For example, 10 items per week.  Compare with [arrival rate](ArrivalRate).  See [throughput](Throughput).
