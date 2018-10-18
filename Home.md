@@ -1,4 +1,4 @@
-Knowledge about Kanban is not particularly well curated (IMHO).  This is an attempt to solve that problem.
+This wiki is attempt to curate current thinking in Kanban.
 
 # Contributing
 
