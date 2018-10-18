@@ -1,4 +1,4 @@
-The 7 cadences of Kanban are:
+The 7 cadences of Kanban describe a schedule for a number of meetings that facilitate different feedback loops in a Kanban system.  Those loops are as follows:
 
 1. [Standup](Standup)
 1. [Replenishment](Replenishment)
