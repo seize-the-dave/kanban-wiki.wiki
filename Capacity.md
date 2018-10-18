@@ -1,1 +1,1 @@
-Can refer to the capacity of a particular [activity](Activity) or a system as a whole ([throughput](Throughput)).
+Capacity can refer to the capacity of a particular [activity](Activity), which is usually related to the number of [workers](Worker) in a team able to carry out the activity, or the system as a whole ([throughput](Throughput)).
