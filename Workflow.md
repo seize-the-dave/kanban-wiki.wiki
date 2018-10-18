@@ -1,1 +1,1 @@
-Workflow describes how a [work item](WorkItem) moves through a Kanban [system](KanbanSystem).
+Workflow describes how a [work item](WorkItem) moves through the different stages of a Kanban [system](KanbanSystem).
