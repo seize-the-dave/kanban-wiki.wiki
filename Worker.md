@@ -1,1 +1,1 @@
-Someone working within a Kanban [system](KanbanSystem).
+Someone carrying out one or more [activities](Activity) within a Kanban [system](KanbanSystem).
