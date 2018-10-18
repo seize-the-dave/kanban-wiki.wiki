@@ -1,0 +1,1 @@
+The number of new work items that pass the [arrival point](ArrivalPoint) over a time period.  For example, 10 items per week.
