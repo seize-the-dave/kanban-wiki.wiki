@@ -1,1 +1,1 @@
-Relates to a following state in a Kanban [system](KanbanSystem) or following system in a [value stream](ValueStream).
+Relates to a following [state](WorkflowState) in a Kanban [system](KanbanSystem) or following system in a [value stream](ValueStream).
