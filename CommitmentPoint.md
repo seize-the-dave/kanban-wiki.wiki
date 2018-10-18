@@ -1,1 +1,1 @@
-[Transition](Transition) immediate following a system [backlog](Backlog).  Commitment comes in two forms: [asymmetric](AsymmetricCommitment) and [symmetric](SymmetricCommitment).
+Push-pull boundary [transition](Transition) immediate following a system [backlog](Backlog).  Commitment comes in two forms: [asymmetric](AsymmetricCommitment) and [symmetric](SymmetricCommitment).
