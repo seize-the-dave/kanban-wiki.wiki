@@ -1,1 +1,0 @@
-Queues are states in a Kanban [system](KanbanSystem) where work is waiting for an [activity](Activity).  Queues are generally considered to be a form of waste.
