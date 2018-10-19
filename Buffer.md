@@ -1,1 +1,1 @@
-See [Queue](Queue)
+An unconstrained [queue](Queue) used for [managing flow](ManagingFlow).
