@@ -1,0 +1,1 @@
+Multiskilling is a technique for [managing flow](ManagingFlow) where [workers](Worker) can carry out more than one [activity](Activity).
