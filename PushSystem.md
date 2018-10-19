@@ -1,0 +1,1 @@
+A push system is a type of system where work is pushed [downstream](Downstream) without consideration of capacity.  Push systems often result in build-ups of inventory.
