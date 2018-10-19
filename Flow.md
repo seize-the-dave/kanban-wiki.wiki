@@ -1,0 +1,1 @@
+Flow is a measure of the absence of friction a piece of work encounters.
