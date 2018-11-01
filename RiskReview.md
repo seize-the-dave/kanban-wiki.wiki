@@ -1,0 +1,1 @@
+The risk review looks at [clusters of blocker](BlockerClustering) tickets, identifies root causes, and adopts countermeasures in order to reduce risk to the [SLE](ServiceLevelExpectation).  This "trims the tail" of the delivery distribution.
